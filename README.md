@@ -3,34 +3,18 @@
   <img alt="Sergio - Full Stack Software Engineer and Applied AI Engineer" src="assets/banner-light.svg" width="100%">
 </picture>
 
-## Software engineering. Applied AI.
+## Hi, I'm Sergio Cabeza de Vaca
 
-I'm **Sergio Cabeza de Vaca**, an AI Engineer at Cactus based in Sevilla. I work across software development, retrieval systems, local inference and agent workflows.
+I'm an applied AI engineer at Cactus in Sevilla, Spain. I build software that helps people find answers in their documents, and tools that give coding agents a place to test what they build.
 
-**[Portfolio and case studies](https://sergio-portfolio-kappa.vercel.app/)** · [Contact](mailto:sergiodev00@gmail.com)
+[Portfolio and case studies](https://sergio-portfolio-kappa.vercel.app/) · [Email me](mailto:sergiodev00@gmail.com)
 
-### Systems I work on
+### Selected projects
 
-| Area | Focus | Public example |
-| --- | --- | --- |
-| Retrieval | Hybrid search, citations and document ingestion | [Synapse AI](https://github.com/Sergio-CVM00/synapse-ai) |
-| Local AI | Local inference and document search | [Local Policy RAG](https://github.com/Sergio-CVM00/local-policy-rag) |
-| Machine learning | Histopathology image classification | [CNN-PANDA](https://github.com/Sergio-CVM00/CNN-PANDA) |
-| Agent workflows | Planning skills and grounded browser actions | [dev-planning](https://github.com/Sergio-CVM00/dev-planning) · [jev-browser-axi](https://github.com/Sergio-CVM00/jev-browser-axi) |
+- **[Synapse AI](https://github.com/Sergio-CVM00/synapse-ai)** explores a question I care about in document search. What should happen when the first search finds weak evidence? Its LangGraph pipeline combines keyword and vector search, evaluates the passages it finds, and can search again before answering with citations.
+- **[Cua QA](https://github.com/Sergio-CVM00/cua-qa)** gives a coding agent its own test computer. The agent can open the app, exercise a workflow and collect evidence while you keep using your desktop.
+- **[CNN-PANDA](https://github.com/Sergio-CVM00/CNN-PANDA)** is my computer vision research project. It cuts labelled patches from prostate tissue slides and trains a DenseNet121 classifier to distinguish benign tissue from Gleason patterns.
 
-### Engineering toolkit
+### Teaching
 
-**Languages & interfaces:** Python, TypeScript, React, FastAPI<br>
-**Retrieval & agents:** LangGraph, LangChain, ChromaDB, Supabase / pgvector<br>
-**Inference & ML:** Ollama, TensorFlow
-
-<details>
-<summary>More public work</summary>
-
-- [Contextual RAG Local](https://github.com/Sergio-CVM00/contextual-rag-local): contextual retrieval running locally.
-- [Android Design Skills](https://github.com/Sergio-CVM00/android-design-skills): practical guidance for native interfaces.
-- [AI coding workshop](https://github.com/Sergio-CVM00/taller-geo-ia): hands-on teaching materials.
-
-</details>
-
-**[See the work in context](https://sergio-portfolio-kappa.vercel.app/)**
+In **[GEOIA](https://github.com/Sergio-CVM00/taller-geo-ia)**, a Spanish-language workshop at the Universidad de Sevilla, geography students build an interactive map by describing it to a coding assistant. The materials walk through the project from placing the first marker to saving places of their own.
